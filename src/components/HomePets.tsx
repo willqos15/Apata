@@ -13,6 +13,8 @@ interface HomePetsProps {
   initialPets: Pet[] | null
 }
 
+//teste pr
+
 export default function HomePets({ initialPets }: HomePetsProps) {
   const { data, isPending, isError } = useQuery({
     queryKey: ['itens'],
