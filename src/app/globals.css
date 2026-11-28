@@ -26,9 +26,8 @@ html, body, #root {
 }
 
 #root {
-  margin-top: 25px;
+  height: auto;
   min-height: 100vh;
-  padding-top: 40px;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -37,6 +36,7 @@ html, body, #root {
 html {
   font-size: 25px;
   scroll-behavior: smooth;
+  scroll-padding-top: 140px;
 }
 
 body {
@@ -91,6 +91,10 @@ body {
 
 @media (max-width: 640px) {
   .input, .textarea { font-size: 18px; }
+}
+
+@media (max-width: 1023px) {
+  html { scroll-padding-top: 88px; }
 }
 
 .plogin {
