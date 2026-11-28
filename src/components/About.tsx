@@ -4,7 +4,7 @@ import Button from './Button'
 
 export default function About() {
   return (
-    <section className="text-(--text-color) text-center md:w-9/12 w-full mx-auto py-8">
+    <section id="sobre-nos" className="text-(--text-color) text-center md:w-9/12 w-full mx-auto py-8">
       <div className="flex sm:flex-row flex-col items-center justify-center gap-4 p-4">
         <TbDog className="sm:text-[500px] text-[200px] h-fit text-(--primary-color)" />
 
