@@ -84,7 +84,7 @@ export default function HomePage() {
               image={pixImage}
               content={
                 <>
-                  <p className="text-[12pt] font-bold">19.552.047/0001-43</p>
+                  <p className="text-[12pt] font-bold">19.522.047/0001-43</p>
                   <p className="text-[10pt]">Sua contribuição faz a diferença!</p>
                 </>
               }
