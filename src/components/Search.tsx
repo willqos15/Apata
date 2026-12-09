@@ -14,20 +14,21 @@ export default function Search({ search, setSearch }: SearchProps) {
   }
 
   return (
-    <div className="w-11/12 justify-center items-center">
-      <form onSubmit={handleSubmit} className="flex flex-nowrap">
-        <input
-          type="text"
-          value={search}
-          placeholder="Buscar por nome."
-          onChange={(e) => setSearch(e.target.value)}
-          className="border-2 border-(--primary-color) bg-(--bg-color) p-1 h-6 rounded-sm sm:w-40 w-32 sm:text-[24px] text-[18px]"
-        />
+    <form
+      onSubmit={handleSubmit}
+      className="flex h-[52px] w-full items-center rounded-full border border-[#E4EBD9] bg-white pl-[18px] pr-[16px] transition-colors focus-within:border-(--primary-color) sm:h-[56px]"
+    >
+      <button type="submit" aria-label="Buscar" className="mr-[12px] flex shrink-0 items-center text-[#8A8F87]">
+        <FaSearch className="text-[18px]" />
+      </button>
 
-        <button type="submit" aria-label="Buscar">
-          <FaSearch className="ml-2 text-(--text-color)" />
-        </button>
-      </form>
-    </div>
+      <input
+        type="text"
+        value={search}
+        placeholder="Pesquisar"
+        onChange={(e) => setSearch(e.target.value)}
+        className="w-full min-w-0 bg-transparent font-sans text-[14px] text-[#4B4B4B] outline-none placeholder:text-[#8A8F87] sm:text-[16px]"
+      />
+    </form>
   )
 }

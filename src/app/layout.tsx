@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
-import { WDXL_Lubrifont_JP_N } from 'next/font/google'
+import { Poppins, WDXL_Lubrifont_JP_N } from 'next/font/google'
 import './globals.css'
 import Providers from './providers'
 import Navbar from '@/components/Navbar'
@@ -13,6 +13,13 @@ const wdxl = WDXL_Lubrifont_JP_N({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-wdxl',
+})
+
+const poppins = Poppins({
+  weight: ['300', '400', '600', '700', '800'],
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-poppins',
 })
 
 export const metadata: Metadata = {
@@ -33,7 +40,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="pt-BR" className={wdxl.variable}>
+    <html lang="pt-BR" className={`${wdxl.variable} ${poppins.variable}`}>
       <body>
         <Providers>
           <div id="root">

@@ -61,7 +61,7 @@ describe('HomePets', () => {
   it('should render the pet list with the initial data', () => {
     renderWithQueryProvider()
 
-    expect(screen.getByText('Adotar um animal:')).toBeInTheDocument()
+    expect(screen.getByText('Encontre seu novo melhor amigo')).toBeInTheDocument()
     expect(screen.getByTestId('pet-item')).toHaveTextContent('Rex')
     expect(screen.getByLabelText('Buscar')).toBeInTheDocument()
   })
