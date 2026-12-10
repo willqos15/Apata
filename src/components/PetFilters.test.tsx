@@ -16,7 +16,7 @@ describe('PetFilters', () => {
 
     render(<PetFilters filters={filters} onChange={vi.fn()} isAdmin={false} />)
 
-    expect(screen.getByPlaceholderText('Buscar por nome.')).toHaveValue('Rex')
+    expect(screen.getByPlaceholderText('Pesquisar')).toHaveValue('Rex')
     expect(screen.getByLabelText('Espécie')).toHaveValue('cachorro')
     expect(screen.getByLabelText('Sexo')).toHaveValue('macho')
     expect(screen.getByLabelText('Porte')).toHaveValue('medio')
@@ -38,7 +38,7 @@ describe('PetFilters', () => {
 
     render(<PetFilters filters={filters} onChange={vi.fn()} isAdmin />)
 
-    expect(screen.getByPlaceholderText('Buscar por nome.')).toHaveValue('Mimi')
+    expect(screen.getByPlaceholderText('Pesquisar')).toHaveValue('Mimi')
     expect(screen.getByLabelText('Espécie')).toHaveValue('gato')
     expect(screen.getByLabelText('Sexo')).toHaveValue('femea')
     expect(screen.getByLabelText('Porte')).toHaveValue('pequeno')
